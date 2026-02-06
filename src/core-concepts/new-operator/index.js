@@ -4,4 +4,4 @@
  * @param {...any} args 构造函数参数
  * @returns {Object} 新创建的实例对象
  */
-function myNew()
+function myNew() {}
